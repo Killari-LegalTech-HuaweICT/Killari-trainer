@@ -71,9 +71,7 @@ ehthumbs.db
 logs/
 *.log
 
-# Ignorar fuentes originales y modelos pesados
-01_Fuentes_Originales/
-05_Modelos_Huawei/
+# Documentos (PDFs)
+*.pdf
+*.PDF
 
-# Archivos procesados regenerables
-04_Data_Procesada/
