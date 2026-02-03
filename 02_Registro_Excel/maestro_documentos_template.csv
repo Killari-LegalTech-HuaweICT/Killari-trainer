@@ -1,0 +1,3 @@
+ID_Archivo,Nombre_Archivo,Tipo_Documento,Delito_Asociado,Texto_Extraído (Raw),Etiqueta_Entidad (NER),Calidad_Data
+001,casacion_345.pdf,Jurisprudencia,Lavado de Activos,"Vistos los autos...","[Juez: San Martín]",Alta
+002,acta_policial_x.pdf,Acta_Policial,Hurto_Agravado,"Siendo las 14:00...","[Imputado: Juan Pérez]",Media

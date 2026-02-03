@@ -1,0 +1,13 @@
+delito
+imputado
+juez
+sentencia
+fallo
+casación
+recurso
+acto
+pericia
+investigación
+lavado_de_activos
+hurto
+homicidio

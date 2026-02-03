@@ -1,0 +1,79 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+venv/
+ENV/
+.venv
+.env
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.tox/
+*.cover
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# IDEs
+.idea/
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Data and models (ignore sensitive or large files)
+/data/raw/
+/data/processed/
+/data/checkpoints/
+/models/
+/checkpoints/
+
+# ModelArts / MindSpore artifacts
+*.mindrecord
+*.ckpt
+
+# Logs
+logs/
+*.log
+
+# Ignorar fuentes originales y modelos pesados
+01_Fuentes_Originales/
+05_Modelos_Huawei/
+
+# Archivos procesados regenerables
+04_Data_Procesada/
